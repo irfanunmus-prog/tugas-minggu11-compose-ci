@@ -1,4 +1,3 @@
-# Tugas Minggu 11: CI untuk Repo Compose
 
 ![CI](https://github.com/irfanunmus/tugas-minggu11-compose-ci/actions/workflows/compose-check.yml/badge.svg)
 
