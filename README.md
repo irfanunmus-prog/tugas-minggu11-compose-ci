@@ -1,3 +1,4 @@
+# Tugas Minggu 11: CI untuk Repo Compose
 
 ![CI](https://github.com/irfanunmus/tugas-minggu11-compose-ci/actions/workflows/compose-check.yml/badge.svg)
 
@@ -36,7 +37,7 @@ Workflow ini secara otomatis memvalidasi sintaks konfigurasi `docker-compose.yml
 3. Badge status di README
    ![Badge](bukti/3-badge.png)
 
-Tautan Pull Request (sudah hijau dan di-merge): https://github.com/irfanunmus-prog/tugas-minggu11-compose-ci/pull/1 
+Tautan Pull Request (sudah hijau dan di-merge): https://github.com/irfanunmus-prog/tugas-minggu11-compose-ci/pull/1
 
 ## Kendala dan cara mengatasinya
 
@@ -46,4 +47,4 @@ Tautan Pull Request (sudah hijau dan di-merge): https://github.com/irfanunmus-pr
 
 ## Refleksi singkat
 
-Penerapan CI sangat membantu mendeteksi kesalahan sintaks atau konfigurasi file sejak dini sebelum kode digabungkan ke branch utama (`main`). Dengan adanya pengujian otomatis pada setiap Pull Request, risiko error saat deployment dapat diminimalkan dan kualitas repositori tetap terjaga.# tugas-minggu11-compose-ci
+Penerapan CI sangat membantu mendeteksi kesalahan sintaks atau konfigurasi file sejak dini sebelum kode digabungkan ke branch utama (`main`). Dengan adanya pengujian otomatis pada setiap Pull Request, risiko error saat deployment dapat diminimalkan dan kualitas repositori tetap terjaga.
